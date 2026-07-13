@@ -1,16 +1,16 @@
-[CD-1: initiolize project](https://github.com/kuzanatoliy/chartjs-demo/issues/1)
+[CD-1: initiolize project](https://github.com/kuzanatoliy/chartjs-demo/issues/1) - Done
 
-[CD-2: add styles quality gates](https://github.com/kuzanatoliy/chartjs-demo/issues/2)
+[CD-2: add styles quality gates](https://github.com/kuzanatoliy/chartjs-demo/issues/2) - Done
 
-[CD-3: Install and configure commitlint](https://github.com/kuzanatoliy/chartjs-demo/issues/3)
+[CD-3: Install and configure commitlint](https://github.com/kuzanatoliy/chartjs-demo/issues/3) - Done
 
-[CD-4: install and configure prettier to the project](https://github.com/kuzanatoliy/chartjs-demo/issues/4)
+[CD-4: install and configure prettier to the project](https://github.com/kuzanatoliy/chartjs-demo/issues/4) - Done
 
-[CD-5: install and configure eslint](https://github.com/kuzanatoliy/chartjs-demo/issues/5)
+[CD-5: install and configure eslint](https://github.com/kuzanatoliy/chartjs-demo/issues/5) - Done
 
-[CD-6: install and configure husky](https://github.com/kuzanatoliy/chartjs-demo/issues/6)
+[CD-6: install and configure husky](https://github.com/kuzanatoliy/chartjs-demo/issues/6) - Done
 
-[CD-7: implement hello world page](https://github.com/kuzanatoliy/chartjs-demo/issues/7)
+[CD-7: implement hello world page](https://github.com/kuzanatoliy/chartjs-demo/issues/7) - Done
 
 [CD-8: Initialize chart js](https://github.com/kuzanatoliy/chartjs-demo/issues/8)
 
