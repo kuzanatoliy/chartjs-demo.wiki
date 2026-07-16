@@ -25,3 +25,11 @@
 [CD-13: seo optimization](https://github.com/kuzanatoliy/chartjs-demo/issues/13)
 
 [CD-14: add mit license](https://github.com/kuzanatoliy/chartjs-demo/issues/14)
+
+[CD-15: create svg icon and add it to application](https://github.com/kuzanatoliy/chartjs-demo/issues/15)
+
+[CD-16: implement footer to the application](https://github.com/kuzanatoliy/chartjs-demo/issues/16)
+
+[CD-17: rewrite from MUI to custom components with](https://github.com/kuzanatoliy/chartjs-demo/issues/17)
+
+[CD-18: prepare test data for vertical chart bar](https://github.com/kuzanatoliy/chartjs-demo/issues/18)
