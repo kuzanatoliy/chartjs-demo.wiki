@@ -28,8 +28,8 @@
 
 [CD-15: create svg icon and add it to application](https://github.com/kuzanatoliy/chartjs-demo/issues/15)
 
-[CD-16: implement footer to the application](https://github.com/kuzanatoliy/chartjs-demo/issues/16)
+[CD-16: implement footer to the application](https://github.com/kuzanatoliy/chartjs-demo/issues/16) - Done
 
-[CD-17: rewrite from MUI to custom components with](https://github.com/kuzanatoliy/chartjs-demo/issues/17)
+[CD-17: rewrite from MUI to custom components with](https://github.com/kuzanatoliy/chartjs-demo/issues/17) - Done
 
 [CD-18: prepare test data for vertical chart bar](https://github.com/kuzanatoliy/chartjs-demo/issues/18)
