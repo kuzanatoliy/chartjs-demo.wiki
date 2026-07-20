@@ -12,19 +12,19 @@
 
 [CD-7: implement hello world page](https://github.com/kuzanatoliy/chartjs-demo/issues/7) - Done
 
-[CD-8: Initialize chart js](https://github.com/kuzanatoliy/chartjs-demo/issues/8)
+[CD-8: Initialize chart js](https://github.com/kuzanatoliy/chartjs-demo/issues/8) - Done
 
-[CD-9: create instructions to generate repeating functionality by generative AI](https://github.com/kuzanatoliy/chartjs-demo/issues/9)
+[CD-9: create instructions to generate repeating functionality by generative AI](https://github.com/kuzanatoliy/chartjs-demo/issues/9) - Done
 
 [CD-10: develop examples for all charts types](https://github.com/kuzanatoliy/chartjs-demo/issues/10)
 
 [CD-11: dark mode](https://github.com/kuzanatoliy/chartjs-demo/issues/11)
 
-[CD-12: deploy application to github pages](https://github.com/kuzanatoliy/chartjs-demo/issues/12)
+[CD-12: deploy application to github pages](https://github.com/kuzanatoliy/chartjs-demo/issues/12) - Done
 
 [CD-13: seo optimization](https://github.com/kuzanatoliy/chartjs-demo/issues/13)
 
-[CD-14: add mit license](https://github.com/kuzanatoliy/chartjs-demo/issues/14)
+[CD-14: add mit license](https://github.com/kuzanatoliy/chartjs-demo/issues/14) - Done
 
 [CD-15: create svg icon and add it to application](https://github.com/kuzanatoliy/chartjs-demo/issues/15)
 
@@ -32,4 +32,4 @@
 
 [CD-17: rewrite from MUI to custom components with](https://github.com/kuzanatoliy/chartjs-demo/issues/17) - Done
 
-[CD-18: prepare test data for vertical chart bar](https://github.com/kuzanatoliy/chartjs-demo/issues/18)
+[CD-18: prepare test data for vertical chart bar](https://github.com/kuzanatoliy/chartjs-demo/issues/18) - Done
