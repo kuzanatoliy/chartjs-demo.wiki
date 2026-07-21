@@ -34,7 +34,7 @@
 
 [CD-18: prepare test data for vertical chart bar](https://github.com/kuzanatoliy/chartjs-demo/issues/22) - Done
 
-[CD-19: rewrite main component to use list or grid layout](https://github.com/kuzanatoliy/chartjs-demo/issues/28)
+[CD-19: rewrite main component to use list or grid layout](https://github.com/kuzanatoliy/chartjs-demo/issues/28) - Done
 
 [CD-20: integrate the application with Google Search Console](https://github.com/kuzanatoliy/chartjs-demo/issues/29)
 
