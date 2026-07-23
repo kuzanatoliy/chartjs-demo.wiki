@@ -16,7 +16,7 @@
 
 [CD-9: create instructions to generate repeating functionality by generative AI](https://github.com/kuzanatoliy/chartjs-demo/issues/9) - Done
 
-[CD-10: develop examples for all charts types](https://github.com/kuzanatoliy/chartjs-demo/issues/10)
+[CD-10: develop examples for all charts types](https://github.com/kuzanatoliy/chartjs-demo/issues/10) - Done
 
 [CD-11: dark mode](https://github.com/kuzanatoliy/chartjs-demo/issues/11)
 
@@ -39,3 +39,11 @@
 [CD-20: integrate the application with Google Search Console](https://github.com/kuzanatoliy/chartjs-demo/issues/29)
 
 [CD-21: integrate yandex webmaster](https://github.com/kuzanatoliy/chartjs-demo/issues/30)
+
+[CD-22: rewrite README.md to describe project details and instruections](https://github.com/kuzanatoliy/chartjs-demo/issues/33) - Done
+
+[CD-23: add to charts role (img) and aria-label (title)](https://github.com/kuzanatoliy/chartjs-demo/issues/34) - Done
+
+[CD-24: application test coverage](https://github.com/kuzanatoliy/chartjs-demo/issues/35) - Done
+
+[CD-25: develop keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/36)
