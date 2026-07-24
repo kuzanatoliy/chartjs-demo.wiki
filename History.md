@@ -18,7 +18,7 @@
 
 [CD-10: develop examples for all charts types](https://github.com/kuzanatoliy/chartjs-demo/issues/10) - Done
 
-[CD-11: dark mode](https://github.com/kuzanatoliy/chartjs-demo/issues/11)
+[CD-11: dark mode](https://github.com/kuzanatoliy/chartjs-demo/issues/11) - Done
 
 [CD-12: deploy application to github pages](https://github.com/kuzanatoliy/chartjs-demo/issues/12) - Done
 
