@@ -26,7 +26,7 @@
 
 [CD-14: add mit license](https://github.com/kuzanatoliy/chartjs-demo/issues/14) - Done
 
-[CD-15: create svg icon and add it to application](https://github.com/kuzanatoliy/chartjs-demo/issues/18)
+[CD-15: create svg icon and add it to application](https://github.com/kuzanatoliy/chartjs-demo/issues/18) - Done
 
 [CD-16: implement footer to the application](https://github.com/kuzanatoliy/chartjs-demo/issues/19) - Done
 
@@ -36,9 +36,9 @@
 
 [CD-19: rewrite main component to use list or grid layout](https://github.com/kuzanatoliy/chartjs-demo/issues/28) - Done
 
-[CD-20: integrate the application with Google Search Console](https://github.com/kuzanatoliy/chartjs-demo/issues/29)
+[CD-20: integrate the application with Google Search Console](https://github.com/kuzanatoliy/chartjs-demo/issues/29) - Done
 
-[CD-21: integrate yandex webmaster](https://github.com/kuzanatoliy/chartjs-demo/issues/30)
+[CD-21: integrate yandex webmaster](https://github.com/kuzanatoliy/chartjs-demo/issues/30) - Done
 
 [CD-22: rewrite README.md to describe project details and instruections](https://github.com/kuzanatoliy/chartjs-demo/issues/33) - Done
 
