@@ -47,3 +47,5 @@
 [CD-24: application test coverage](https://github.com/kuzanatoliy/chartjs-demo/issues/35) - Done
 
 [CD-25: develop keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/36)
+
+[СD-26: add choice between navigation strategy](https://github.com/kuzanatoliy/chartjs-demo/issues/44)
