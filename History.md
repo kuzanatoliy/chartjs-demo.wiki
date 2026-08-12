@@ -46,6 +46,10 @@
 
 [CD-24: application test coverage](https://github.com/kuzanatoliy/chartjs-demo/issues/35) - Done
 
-[CD-25: develop keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/36)
+[CD-25: develop keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/36) - Done
 
 [СD-26: add choice between navigation strategy](https://github.com/kuzanatoliy/chartjs-demo/issues/44)
+
+[CD-27: update file structure](https://github.com/kuzanatoliy/chartjs-demo/issues/46)
+
+[CD-28: implement a11y legend plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/47)
