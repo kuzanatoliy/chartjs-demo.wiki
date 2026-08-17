@@ -54,7 +54,7 @@
 
 [CD-28: implement a11y legend plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/47)
 
-[CD-29: create build ts config to exclude unit tests from build process](https://github.com/kuzanatoliy/chartjs-demo/issues/50)
+[CD-29: create build ts config to exclude unit tests from build process](https://github.com/kuzanatoliy/chartjs-demo/issues/50) - Done
 
 [CD-30: integrate keyboard navigation package](https://github.com/kuzanatoliy/chartjs-demo/issues/51)
 
