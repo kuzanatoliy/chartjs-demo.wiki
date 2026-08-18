@@ -58,6 +58,6 @@
 
 [CD-30: integrate keyboard navigation package](https://github.com/kuzanatoliy/chartjs-demo/issues/51)
 
-[CD-31: run auto tests after deployment](https://github.com/kuzanatoliy/chartjs-demo/issues/52)
+[CD-31: run auto tests after deployment](https://github.com/kuzanatoliy/chartjs-demo/issues/52) - Done
 
 [CD-32: add update package version pipeline](https://github.com/kuzanatoliy/chartjs-demo/issues/53)
