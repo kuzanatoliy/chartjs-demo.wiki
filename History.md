@@ -22,7 +22,7 @@
 
 [CD-12: deploy application to github pages](https://github.com/kuzanatoliy/chartjs-demo/issues/12) - Done
 
-[CD-13: seo optimization](https://github.com/kuzanatoliy/chartjs-demo/issues/13)
+[CD-13: seo optimization](https://github.com/kuzanatoliy/chartjs-demo/issues/13) - Done
 
 [CD-14: add mit license](https://github.com/kuzanatoliy/chartjs-demo/issues/14) - Done
 
@@ -48,9 +48,9 @@
 
 [CD-25: develop keyboard navigation plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/36) - Done
 
-[СD-26: add choice between navigation strategy](https://github.com/kuzanatoliy/chartjs-demo/issues/44)
+[СD-26: add choice between navigation strategy](https://github.com/kuzanatoliy/chartjs-demo/issues/44) - Done
 
-[CD-27: update file structure](https://github.com/kuzanatoliy/chartjs-demo/issues/46)
+[CD-27: update file structure](https://github.com/kuzanatoliy/chartjs-demo/issues/46) - Done
 
 [CD-28: implement a11y legend plugin logic](https://github.com/kuzanatoliy/chartjs-demo/issues/47)
 
@@ -61,3 +61,5 @@
 [CD-31: run auto tests after deployment](https://github.com/kuzanatoliy/chartjs-demo/issues/52) - Done
 
 [CD-32: add update package version pipeline](https://github.com/kuzanatoliy/chartjs-demo/issues/53)
+
+[CD-33: add direction control](https://github.com/kuzanatoliy/chartjs-demo/issues/53) - Done
