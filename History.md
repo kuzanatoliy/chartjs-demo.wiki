@@ -62,4 +62,4 @@
 
 [CD-32: add update package version pipeline](https://github.com/kuzanatoliy/chartjs-demo/issues/53)
 
-[CD-33: add direction control](https://github.com/kuzanatoliy/chartjs-demo/issues/53) - Done
+[CD-33: add direction control](https://github.com/kuzanatoliy/chartjs-demo/issues/57) - Done
