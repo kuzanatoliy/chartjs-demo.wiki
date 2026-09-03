@@ -69,3 +69,5 @@
 [CD-35: improve pronunciation for legend navigation plugin](https://github.com/kuzanatoliy/chartjs-demo/issues/73)
 
 [CD-36: replace local plugin to library](https://github.com/kuzanatoliy/chartjs-demo/issues/74)
+
+[CD-37: fix position problem legend positions](https://github.com/kuzanatoliy/chartjs-demo/issues/75)
