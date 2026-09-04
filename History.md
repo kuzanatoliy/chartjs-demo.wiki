@@ -64,10 +64,10 @@
 
 [CD-33: add direction control](https://github.com/kuzanatoliy/chartjs-demo/issues/57) - Done
 
-[CD-34: implement legend navigation strategy selector](https://github.com/kuzanatoliy/chartjs-demo/issues/72)
+[CD-34: implement legend navigation strategy selector](https://github.com/kuzanatoliy/chartjs-demo/issues/72) - Done
 
-[CD-35: improve pronunciation for legend navigation plugin](https://github.com/kuzanatoliy/chartjs-demo/issues/73)
+[CD-35: improve pronunciation for legend navigation plugin](https://github.com/kuzanatoliy/chartjs-demo/issues/73) - Done
 
-[CD-36: replace local plugin to library](https://github.com/kuzanatoliy/chartjs-demo/issues/74)
+[CD-36: replace local plugin to library](https://github.com/kuzanatoliy/chartjs-demo/issues/74) - Done
 
-[CD-37: fix position problem legend positions](https://github.com/kuzanatoliy/chartjs-demo/issues/75)
+[CD-37: fix position problem legend positions](https://github.com/kuzanatoliy/chartjs-demo/issues/75) - Done
