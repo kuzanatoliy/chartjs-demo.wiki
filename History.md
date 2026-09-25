@@ -71,3 +71,9 @@
 [CD-36: replace local plugin to library](https://github.com/kuzanatoliy/chartjs-demo/issues/74) - Done
 
 [CD-37: fix position problem legend positions](https://github.com/kuzanatoliy/chartjs-demo/issues/75) - Done
+
+[CD-38: implement plugin that will pronounce tooltip content](https://github.com/kuzanatoliy/chartjs-demo/issues/80) - Done
+
+[CD-39: integrate plugin in demo application and cleanup code base](https://github.com/kuzanatoliy/chartjs-demo/issues/81) - Done
+
+[CD-40: modify update pipeline to support new plugin](https://github.com/kuzanatoliy/chartjs-demo/issues/82) - Done
